@@ -1,3 +1,7 @@
+/tests/
 /vendor/
 /.vscode/
 /.idea/
+/docker/
+docker-compose.yaml
+sail.sh
