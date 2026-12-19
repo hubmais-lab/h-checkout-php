@@ -216,7 +216,7 @@ $transaction = HCheckout::transactions()->boleto(
 
 use Hubmais\HCheckout\Facades\HCheckout;
 
-$transaction = HCheckout::transactions()->boleto(
+$transaction = HCheckout::transactions()->link(
     amount: '100.00',
     description: 'Teste',
     payments_accepts: ['credit','pix','boleto'],
